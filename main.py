@@ -6,4 +6,9 @@ app = Flask(__name__)
 @app.route("/")
 def hello_world():
     today = datetime.now()
-    return render_template("index.html" , today=today)
+    return render_template("index.html", today=today)
+
+
+@app.route("/o-mne")
+def about_me():
+    return render_template("o-mne.html")
